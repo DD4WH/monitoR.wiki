@@ -1,4 +1,4 @@
-Welcome to the wiki for this first approach on auto-ID of simply structured bird calls!
+Welcome to the wiki for my approach on auto-ID of simply structured bird calls!
 
 PROBLEM DESCRIPTION
 We use a set of 10 to 20 high quality audio recorders to record bird vocalizations for species identification and mapping. This field recording effort is aimed at highly endangered, sometimes cryptic bird species, often vocalizing at night. For this WIKI, we describe the process with the example of the **Eurasian Pygmy owl** _Glaucidium passerinum_ https://en.wikipedia.org/wiki/Eurasian_pygmy_owl
@@ -10,11 +10,11 @@ AIMS
 
 METHODS
 * we used 10 passive acoustic monitoring devices: microSoundRecorder https://forum.pjrc.com/threads/52175-Audio-Recording-Logging-to-SD-card-gt-microSoundRecorder?p=208945&viewfull=1#post208945
-* microSoundRecorder: DIY Audio Recorder which uses ICS43434 I2S microphone at 48ksps sample rate & 16bit, measured noise level is 64dBFS across full audio bandwidth
+* microSoundRecorder: DIY Audio Recorder which uses ICS43434 I2S microphone at 48ksps sample rate & 16bit, measured noise level is 64dBFS across full audio bandwidth. Devices are made water-resistant by putting the whole device (including the mic) into a zip plastic bag.
 * Field site is Dresden, Dresdner Heide, a 10km x 10km large mixed coniferous and deciduous forest area
 * 10 recorders were put into the field from March 26th 2020 to April 2nd 2020 and programmed to record every day from 04:00-09:00 and 17:00-22:00 CET. 
 
-STEPS
+ANALYSIS STEPS
 
 TRAINING the system
 
