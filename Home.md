@@ -1,7 +1,7 @@
 Welcome to the wiki for this first approach on auto-ID of simply structured bird calls!
 
 PROBLEM DESCRIPTION
-We use a set of 10 to 20 high quality audio recorders to record bird vocalizations for species identification and mapping. This field recording effort is aimed at highly endangered, sometimes cryptic bird species, often vocalizing at night. For this WIKI, we describe the process with the example of the **Pygmy owl** _Glaucidium passerinum_.
+We use a set of 10 to 20 high quality audio recorders to record bird vocalizations for species identification and mapping. This field recording effort is aimed at highly endangered, sometimes cryptic bird species, often vocalizing at night. For this WIKI, we describe the process with the example of the **Eurasian Pygmy owl** _Glaucidium passerinum_ (https://en.wikipedia.org/wiki/Eurasian_pygmy_owl)[WIKIPEDIA].
 
 If you record bird vocals for a week or two with 10 to 20 recorders, you have a nice spatially distributed dataset, BUT you will also have a whole hard disk filled with many hundreds of Gigabytes of recordings. You cannot listen to all these recordings in order to identify the birds (unless you also have access to the working power of many hundreds of cheap, well trained and really keen students . . .). So there is a strong need for an automated method to identify the bird of target in all the recordings from the field. Katz et al. described a simple, but effective way of doing this with the statistical software R and the library monitoR. 
 
