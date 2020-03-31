@@ -10,9 +10,9 @@
 
 ## _**open source audio recorder**_
 
-I use the Teensy 3.6-based 
+I use the Teensy 3.6-based open source 
 
-open source **microSoundRecorder**:
+**microSoundRecorder**:
 
 https://github.com/WMXZ-EU/microSoundRecorder/wiki
 
