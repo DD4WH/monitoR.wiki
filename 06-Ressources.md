@@ -3,7 +3,7 @@
 
 **Katz et al. (2016a)**: Tools for automated acoustic monitoring within the R package monitoR. - Bioacoustics 25(2): 197-210. [HERE](https://www.tandfonline.com/eprint/NI5VQSYmyjGTNHFduDgK/full)
 
-**Katz et al. (2016b)**: Assessment of error rates in acoustic monitoring with the R package monitoR. - Bioacoustics  
+**Katz et al. (2016b)**: Assessment of error rates in acoustic monitoring with the R package monitoR. - Bioacoustics 25(2): 177-196. [HERE](https://www.tandfonline.com/doi/full/10.1080/09524622.2015.1133320)  
 
 **Northeast Temperate Network**: SOP 8 - Automated Sound Detection and Classification.(this is a superb manual to using R with the library monitoR) [HERE](https://www.usanpn.org/files/shared/files/NETN%20Acoustic%20Protocol.pdf)
 
