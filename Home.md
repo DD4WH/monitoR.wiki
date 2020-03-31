@@ -15,8 +15,6 @@ If you record bird vocals for a week or two with 10 to 20 recorders, you will pr
 
 * Training the system, so that it can identify the bird call in the recordings
 * Classify your recording with the trained system
+* Evaluate the precision and recall of the Classifier
 
-
-
-
-## RESSOURCES
+For detailed descriptions of those steps click on the links on the right side 
