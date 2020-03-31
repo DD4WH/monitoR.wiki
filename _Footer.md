@@ -1,1 +1,1 @@
-(c) DD4WH 2020
+(c) DD4WH 2020, GNU GPLv3
