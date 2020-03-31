@@ -19,10 +19,4 @@ If you record bird vocals for a week or two with 10 to 20 recorders, you will pr
 
 
 
-## CLASSIFICATION of files with the system
-
-* for this purpose take WAV file audio recordings from the field
-* 
-*  
-
 ## RESSOURCES
