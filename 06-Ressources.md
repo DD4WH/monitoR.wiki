@@ -10,7 +10,11 @@
 
 ## _**open source audio recorder**_
 
-I use the Teensy 3.6.-based open source microSoundRecorder:
+I use the Teensy 3.6-based 
+
+open source **microSoundRecorder**:
+
+https://github.com/WMXZ-EU/microSoundRecorder/wiki
 
 https://forum.pjrc.com/threads/52175-Audio-Recording-Logging-to-SD-card-gt-microSoundRecorder?p=208945&viewfull=1#post208945
 
