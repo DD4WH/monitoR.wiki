@@ -24,9 +24,9 @@ For ultrasound, I use the excellent Teensy Recorder:
 
 **Vrignault, Jean-Do. (2020, work in progress)**: Teensy Recorder - Passive Recorder & Active Recorder for bats and horseshoe bat logger  [HERE](https://framagit.org/PiBatRecorderPojects/TeensyRecorders)
 
-I do not like and do not use the AudioMoth because of the lower sound quality and its loss of programming during battery change and its lack of a trigger for ultrasound recording, altogether making it pretty useless for environmental research. 
+I do not like and I _**do not use the AudioMoth**_ because of the lower sound quality and its loss of programming during battery change and its lack of a trigger for ultrasound recording, altogether making it pretty useless for environmental research. 
 
-I do not like and use Raspberry Pi-based recorders because of their horribly high power supply requirements.
+I do not like and I **_do not use Raspberry Pi-based recorders_** because of their horribly high power supply requirements.
 
 Nonetheless, here are the papers on some other recorders: 
 
