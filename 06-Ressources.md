@@ -28,7 +28,7 @@ I do not like and I _**do not use the AudioMoth**_ because of the lower sound qu
 
 I do not like and I **_do not use Raspberry Pi-based recorders_** because of their horribly high power supply requirements.
 
-Nonetheless, here are the papers on some other recorders: 
+Just for reference and for you to make your own decision, here are the papers on some other recorders (Arnold Andreasson has an extremely interesting holistic approach!): 
 
 **Whytock RC & J Christie (2017)**: Solo: an open source, customizable and inexpensive audio recorder for bioacoustic research. - Methods in Ecology and Evolution 2017 (8): 308-312. [Raspberry PI] [PAPER](https://besjournals.onlinelibrary.wiley.com/doi/epdf/10.1111/2041-210X.12678) [HOMEPAGE](https://solo-system.github.io/home.html)
 
