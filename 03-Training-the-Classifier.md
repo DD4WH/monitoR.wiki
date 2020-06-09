@@ -58,7 +58,6 @@ In this example, we focus on very simply structured bird calls. This method is n
 >                               frq.lim = c(0.3, 3.1), buffer = 1, name = "t2", wl=512)
 >        Template3 <- makeBinTemplate(T3.fp, amp.cutoff = -22, score.cutoff = 3, t.lim = c(25, 27),
 >                               frq.lim = c(1, 3.3), buffer = 2, name = "t3", wl=512)
-
 >        TemplateCombi <- combineBinTemplates(Template1, Template2, Template3)
 
 
