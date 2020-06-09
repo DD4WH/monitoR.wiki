@@ -21,15 +21,11 @@ In this example, we focus on very simply structured bird calls. This method is n
 
 * resample WAV-files to the correct sample rate (which matches the sample rate of your recordings you want to classify)
 
-      `library(bioacoustics)`
-
-      `# run only once, this resamples the specified WAV-file to the desired sample rate (48kHz in this case) #`
-
-      `C1 <- readWave(paste(Training_dir,"KS1.wav", sep="/"))`
-
-      `C1 <- resample(C1, 48000)`
-
-      `savewav(C1, 48000, filename="KS1.wav")`
+      library(bioacoustics)
+      # run only once, this resamples the specified WAV-file to the desired sample rate (48kHz in this case) #
+      C1 <- readWave(paste(Training_dir,"KS1.wav", sep="/"))
+      C1 <- resample(C1, 48000)
+      savewav(C1, 48000, filename="KS1.wav")
 
 
 * build the classifier (= template list)
