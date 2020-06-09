@@ -36,7 +36,49 @@ In this example, we focus on very simply structured bird calls. This method is n
 
 `savewav(C1, 48000, filename="KS1.wav")`
 
- 
+
+* build the classifier (= template list)
+
+`# define file path of the three well chosen representative call files`
+
+`T1.fp <- file.path(Training_dir, "KS1.wav")`
+
+`T2.fp <- file.path(Training_dir, "KS2W.wav")`
+
+`T3.fp <- file.path(Training_dir, "TS_KS.wav")`
+
+`# make templates one-by-one`
+
+`Template1 <- makeBinTemplate(T1.fp, amp.cutoff = -32, score.cutoff = 3, t.lim = c(3.5, 9.7),`
+
+                             `frq.lim = c(0.2, 3.3), buffer = 2, name = "t1", wl=2048)`
+
+* for the individual templates, much time has to be invested!
+
+1. Find the correct sensitivity depending on the signal-noise-ratio of the recording --> adjust amp.cutoff, until the spurious dots are gone and only the real signal (call of the bird) is visible in the spectrogram
+
+2. Find the correct time window, in which the call of interest (or a sequence of calls) occurs --> adjust t.lim [given in seconds]
+
+3. Find the right frequency window, in which the most distinctive features of the call are situated --> adjust frq.lim [given in kiloHerz]
+
+4. Define a buffer around the call, the buffer zone is ignored by the classifying algorithm (I tend to use 0, 1 or 2 for this setting)
+
+5. Do not forget to change "name" to the correct template name, do not forget to specify the correct file path for the template file [first entry after the bracket]
+
+6. Specify the FFT window. Very important, because this defines the frequency and time resolution of the template --> try out integers of 2 [128, 256, 512, 1024, 2048, 4096, 8192, 16384 . . .]
+
+
+`Template2 <- makeBinTemplate(T2.fp, amp.cutoff = -32, score.cutoff = 3, t.lim = c(4.95, 5.75),`
+
+                             `frq.lim = c(0.3, 3.1), buffer = 1, name = "t2", wl=512)`
+
+`Template3 <- makeBinTemplate(T3.fp, amp.cutoff = -22, score.cutoff = 3, t.lim = c(25, 27),`
+
+                             `frq.lim = c(1, 3.3), buffer = 2, name = "t3", wl=512)`
+
+`# combine the templates into ONE CLASSIFIER template`
+
+`TemplateCombi <- combineBinTemplates(Template1, Template2, Template3) `
 
 
 
