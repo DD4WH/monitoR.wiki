@@ -53,6 +53,10 @@ In this example, we focus on very simply structured bird calls. This method is n
 
 6. Specify the FFT window. Very important, because this defines the frequency and time resolution of the template --> try out integers of 2 [128, 256, 512, 1024, 2048, 4096, 8192, 16384 . . .]
 
+7. Do the same tweaking for the two remaining templates
+
+8. Combine the three templates into one template list
+
 
         Template2 <- makeBinTemplate(T2.fp, amp.cutoff = -32, score.cutoff = 3, t.lim = c(4.95, 5.75),
                                frq.lim = c(0.3, 3.1), buffer = 1, name = "t2", wl=512)
