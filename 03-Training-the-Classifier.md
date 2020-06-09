@@ -53,9 +53,9 @@ In this example, we focus on very simply structured bird calls. This method is n
 
 6. Specify the FFT window. Very important, because this defines the frequency and time resolution of the template --> try out integers of 2 [128, 256, 512, 1024, 2048, 4096, 8192, 16384 . . .]
 
-`      jhgdasdkjgh`
-      `kjhsadkjash`
-      `jhgdljsgh`
+      jhgdasdkjgh
+      kjhsadkjash
+      jhgdljsgh
 
 
 * Once you have combined the templates into one template, you can use it to classify recordings with unknown content !
