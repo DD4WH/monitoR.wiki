@@ -74,5 +74,5 @@ In this example, we focus on very simply structured bird calls. This method is n
 
 `TemplateCombi <- combineBinTemplates(Template1, Template2, Template3) `
 
-
+* Once you have combined the templates into one template, you can use it to classify recordings with unknown content !
 
