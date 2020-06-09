@@ -6,7 +6,19 @@ In this example, we focus on very simply structured bird calls. This method is n
 
 ### Workflow
 
-* look for recordings which could be used as references. These should be representative for the expected call types for the focal species at the specific time of the year [for example, we used different classifiers ] 
+* look for recordings which could be used as references. These should be representative for the expected call types for the focal species at the specific time of the year [for example, we use different template lists for spring and autumn calls of Pygmy Owl]. Good resource is Xenocanto
+
+* Make sure that the recordings are in WAV-format and have exactly the same sample rate as your own recordings you plan to classify ! This involves two steps:
+
+* Convert MP3-files to WAV-files
+
+`library(warbleR)
+# conversion from MP3 to WAV
+setwd(Training_dir)
+# run only once #
+mp32wav()
+`
+ 
 
 
 
