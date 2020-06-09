@@ -14,6 +14,8 @@ In this example, we focus on very simply structured bird calls. This method is n
 
 `library(warbleR)`
 
+`Training_dir <- "f:/Lehre/11_SS2020/AutoID_Sperlingskauz/Training"`
+
 `# conversion from MP3 to WAV`
 
 `setwd(Training_dir)`
