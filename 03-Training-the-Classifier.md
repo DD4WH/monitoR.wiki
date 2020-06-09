@@ -12,11 +12,11 @@ In this example, we focus on very simply structured bird calls. This method is n
 
 * Convert MP3-files to WAV-files
 
-`library(warbleR)
-# conversion from MP3 to WAV
-setwd(Training_dir)
-# run only once #
-mp32wav()`
+`library(warbleR)`
+`# conversion from MP3 to WAV`
+`setwd(Training_dir)`
+`# run only once #`
+`mp32wav()`
 
  
 
