@@ -18,9 +18,19 @@ In this example, we focus on very simply structured bird calls. This method is n
 
 `setwd(Training_dir)`
 
-`# run only once #`
+`# run only once, this converts ALL mp3-files in the working directory to WAV #`
 
 `mp32wav()`
+
+* resample WAV-files to the correct sample rate (which matches the sample rate of your recordings you want to classify)
+
+`library(bioacoustics)`
+
+`C1 <- readWave(paste(Training_dir,"KS1.wav", sep="/"))`
+
+`C1 <- resample(C1, 48000)`
+
+`savewav(C1, 48000, filename="KS1.wav")`
 
  
 
