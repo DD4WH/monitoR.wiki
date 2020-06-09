@@ -28,6 +28,8 @@ In this example, we focus on very simply structured bird calls. This method is n
 
 `library(bioacoustics)`
 
+`# run only once, this resamples ALL mp3-files in the working directory to the desired sample rate (48kHz in this case) #`
+
 `C1 <- readWave(paste(Training_dir,"KS1.wav", sep="/"))`
 
 `C1 <- resample(C1, 48000)`
