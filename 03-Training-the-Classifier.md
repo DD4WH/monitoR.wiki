@@ -13,15 +13,10 @@ In this example, we focus on very simply structured bird calls. This method is n
 * Convert MP3-files to WAV-files
 
       library(warbleR)
-
       Training_dir <- "f:/Lehre/11_SS2020/AutoID_Sperlingskauz/Training"
-
       # conversion from MP3 to WAV
-
       setwd(Training_dir)
-
       # run only once, this converts ALL mp3-files in the working directory to WAV #
-
       mp32wav()
 
 * resample WAV-files to the correct sample rate (which matches the sample rate of your recordings you want to classify)
@@ -67,15 +62,22 @@ In this example, we focus on very simply structured bird calls. This method is n
 6. Specify the FFT window. Very important, because this defines the frequency and time resolution of the template --> try out integers of 2 [128, 256, 512, 1024, 2048, 4096, 8192, 16384 . . .]
 
 
+      library(warbleR)
+      Training_dir <- "f:/Lehre/11_SS2020/AutoID_Sperlingskauz/Training"
+      # conversion from MP3 to WAV
+      setwd(Training_dir)
+      # run only once, this converts ALL mp3-files in the working directory to WAV #
+      mp32wav()
+
       Template2 <- makeBinTemplate(T2.fp, amp.cutoff = -32, score.cutoff = 3, t.lim = c(4.95, 5.75), frq.lim = c(0.3,
-      3.1), buffer = 1, name = "t2", wl=512)`
+      3.1), buffer = 1, name = "t2", wl=512)
 
       Template3 <- makeBinTemplate(T3.fp, amp.cutoff = -22, score.cutoff = 3, t.lim = c(25, 27), frq.lim = c(1, 3.3), 
-      buffer = 2, name = "t3", wl=512)`
+      buffer = 2, name = "t3", wl=512)
 
-      # combine the templates into ONE CLASSIFIER template`
+      # combine the templates into ONE CLASSIFIER template
 
-      TemplateCombi <- combineBinTemplates(Template1, Template2, Template3) `
+      TemplateCombi <- combineBinTemplates(Template1, Template2, Template3)
 
 
 * Once you have combined the templates into one template, you can use it to classify recordings with unknown content !
