@@ -53,7 +53,7 @@ In this example, we focus on very simply structured bird calls. This method is n
 
 6. Specify the FFT window. Very important, because this defines the frequency and time resolution of the template --> try out integers of 2 [128, 256, 512, 1024, 2048, 4096, 8192, 16384 . . .]
 
-7. The ID score threshold determines whether a detected call event is given to the user or not. So, one strategy could be to keep this score quite low and play with the threshold in the resulting spreadsheet explained in the section "04 Applying the Classifier to unknown WAV files"
+7. The ID score threshold (score.cutoff) determines whether a detected call event is given to the user or not. So, one strategy could be to keep this score quite low and play with the threshold in the resulting spreadsheet explained in the section "04 Applying the Classifier to unknown WAV files"
 
 7. Do the same tweaking for the two remaining templates
 
