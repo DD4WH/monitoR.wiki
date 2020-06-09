@@ -23,4 +23,4 @@ Once you have created a template or template list for your bird call of interest
       setwd(Classification_dir)
       write.csv2(SK_IDscores, file = "Sperlingskauz_Rec1_agg.csv")
 
-* 
+* the resulting spreadsheet with the aggregated ID scores can now be scanned through manually and searched for large ID scores and those recordings checked by ear !
