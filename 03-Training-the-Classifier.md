@@ -12,17 +12,17 @@ In this example, we focus on very simply structured bird calls. This method is n
 
 * Convert MP3-files to WAV-files
 
-      `library(warbleR)`
+      library(warbleR)
 
-      `Training_dir <- "f:/Lehre/11_SS2020/AutoID_Sperlingskauz/Training"`
+      Training_dir <- "f:/Lehre/11_SS2020/AutoID_Sperlingskauz/Training"
 
-      `# conversion from MP3 to WAV`
+      # conversion from MP3 to WAV
 
-      `setwd(Training_dir)`
+      setwd(Training_dir)
 
-      `# run only once, this converts ALL mp3-files in the working directory to WAV #`
+      # run only once, this converts ALL mp3-files in the working directory to WAV #
 
-      `mp32wav()`
+      mp32wav()
 
 * resample WAV-files to the correct sample rate (which matches the sample rate of your recordings you want to classify)
 
