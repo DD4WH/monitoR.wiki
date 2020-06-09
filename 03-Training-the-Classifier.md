@@ -12,44 +12,45 @@ In this example, we focus on very simply structured bird calls. This method is n
 
 * Convert MP3-files to WAV-files
 
-`library(warbleR)`
+      `library(warbleR)`
 
-`Training_dir <- "f:/Lehre/11_SS2020/AutoID_Sperlingskauz/Training"`
+      `Training_dir <- "f:/Lehre/11_SS2020/AutoID_Sperlingskauz/Training"`
 
-`# conversion from MP3 to WAV`
+      `# conversion from MP3 to WAV`
 
-`setwd(Training_dir)`
+      `setwd(Training_dir)`
 
-`# run only once, this converts ALL mp3-files in the working directory to WAV #`
+      `# run only once, this converts ALL mp3-files in the working directory to WAV #`
 
-`mp32wav()`
+      `mp32wav()`
 
 * resample WAV-files to the correct sample rate (which matches the sample rate of your recordings you want to classify)
 
-`library(bioacoustics)`
+      `library(bioacoustics)`
 
-`# run only once, this resamples the specified WAV-file to the desired sample rate (48kHz in this case) #`
+      `# run only once, this resamples the specified WAV-file to the desired sample rate (48kHz in this case) #`
 
-`C1 <- readWave(paste(Training_dir,"KS1.wav", sep="/"))`
+      `C1 <- readWave(paste(Training_dir,"KS1.wav", sep="/"))`
 
-`C1 <- resample(C1, 48000)`
+      `C1 <- resample(C1, 48000)`
 
-`savewav(C1, 48000, filename="KS1.wav")`
+      `savewav(C1, 48000, filename="KS1.wav")`
 
 
 * build the classifier (= template list)
 
-`# define file path of the three well chosen representative call files`
+      `# define file path of the three well chosen representative call files`
 
-`T1.fp <- file.path(Training_dir, "KS1.wav")`
+      `T1.fp <- file.path(Training_dir, "KS1.wav")`
 
-`T2.fp <- file.path(Training_dir, "KS2W.wav")`
+      `T2.fp <- file.path(Training_dir, "KS2W.wav")`
 
-`T3.fp <- file.path(Training_dir, "TS_KS.wav")`
+      `T3.fp <- file.path(Training_dir, "TS_KS.wav")`
 
-`# make templates one-by-one`
+      `# make templates one-by-one`
 
-`Template1 <- makeBinTemplate(T1.fp, amp.cutoff = -32, score.cutoff = 3, t.lim = c(3.5, 9.7), frq.lim = c(0.2, 3.3), buffer = 2, name = "t1", wl=2048)`
+      `Template1 <- makeBinTemplate(T1.fp, amp.cutoff = -32, score.cutoff = 3, t.lim = c(3.5, 9.7), frq.lim = c(0.2, 
+       3.3), buffer = 2, name = "t1", wl=2048)`
 
 * for the individual templates, much time has to be invested!
 
