@@ -27,6 +27,7 @@ For ultrasound, I use the excellent Teensy Recorder:
 I do not like and I _**do not use the AudioMoth**_ because of the lower sound quality and its loss of programming during battery change and its lack of a trigger for ultrasound recording, altogether making it pretty useless for environmental research. 
 
 I do not like and I **_do not use Raspberry Pi-based recorders_** because of their horribly high power supply requirements.
+Well . . . maybe I should revise this statement, because there is the fabulous RPi-based birdnet-system by Patrick mcguirepr89 !!!
 
 Just for reference and for you to make your own decision, here are the papers on some other recorders (Arnold Andreasson has an extremely interesting holistic approach!): 
 
